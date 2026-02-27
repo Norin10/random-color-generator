@@ -6,8 +6,9 @@
 
 body{
     font-family: 'sans';
-    background: #19172e;
+    /* background: #19172e; */
     color: white;
+     background: linear-gradient(135deg, #141e30, #243b55);
 }
 
 @font-face {
@@ -23,22 +24,24 @@ body{
 }
 
 .btn{
-    padding: 10px 60px;
     margin: 20px auto;
-    background: #333;
     display: block;
     font-size: 1.5rem;
     cursor: pointer;
-    border-radius: 5px;
-    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 12px;
+    transition: 0.3s ease;
     
 }
 
 .btn:hover{
-    background: green;
-    color: white;
+      transform: translateY(-3px);
+    background: rgba(255,255,255,0.2);
 }
-
 
 .copy {
   padding: 15px 20px;
@@ -53,18 +56,31 @@ body{
 .container {
     display: flex;
     flex-wrap: wrap;
+    margin: 0 0 20px 40px;
+    justify-content: center;
 }
 
 .box{
     width: 180px ;
-    height: 150px;
+    height: 100px;
     display: flex;
     justify-content: center;
     align-items: center;
     background: #19172e;
-    border: 1px solid #19172e;
-    border-radius: 10px;
+    border: 0px solid #19172e;
     font-size: 1.5rem;
+    margin: 10px 5px;
+    border-radius: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+   
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.box:hover {
+     transform: translateY(-6px) scale(1.05);
 }
 
 footer{

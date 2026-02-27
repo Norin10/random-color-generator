@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'sans';
+    background: #19172e;
+    color: white;
+}
+
+@font-face {
+    font-family: 'sans' ;
+    src: url("font/sans.ttf");
+}
+
+.heading{
+    justify-content: center;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 2rem;
+}
+
+.btn{
+    padding: 10px 60px;
+    margin: 20px auto;
+    background: #333;
+    display: block;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    
+}
+
+.btn:hover{
+    background: green;
+    color: white;
+}
+
+
+.copy {
+  padding: 15px 20px;
+  font-size: 1.5rem;
+  margin: 20px auto;
+  background:#19172e;
+  cursor: not-allowed ;
+  user-select: none;
+  text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.box{
+    width: 180px ;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #19172e;
+    border: 1px solid #19172e;
+    border-radius: 10px;
+    font-size: 1.5rem;
+}
+
+footer{
+    text-align: center;
+    font-size: 1rem;
+    bottom: 0;
+    margin-bottom: 0;
+    padding: 5px;
+    line-height: 3vh;
+}
+
+.body{
+    display: flex;
+    flex-direction: column;
+}
+
+
+@media (max-width: 500px) {
+  .box {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .item {
+    flex-direction: column;
+  }
+  .copy {
+    margin-left: 0px;
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 300px) {
+  .copy {
+    padding: 5px;
+    width: fit-content;
+    text-align: center;
+  }
+  .btn {
+    padding: 5px;
+  }
+}
